@@ -6,7 +6,7 @@ import org.testng.annotations.Test;
 public class BasicTest {
     @Test
     public void autosuggestionTest1(){
-        Browser browser = Playwright.create().chromium().launch(new BrowserType.LaunchOptions().setHeadless(false).setSlowMo(1000));
+        Browser browser = Playwright.create().chromium().launch(new BrowserType.LaunchOptions().setHeadless(true).setSlowMo(1000));
         Page page = browser.newPage();
 
         try{
